@@ -1,0 +1,50 @@
+.store-toast {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 9999;
+  background: #111;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 4px;
+  font-size: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.store-msg {
+  margin: 8px 0 12px;
+  font-size: 14px;
+}
+
+.store-msg--error {
+  color: #b00020;
+}
+
+.store-msg--ok {
+  color: #0a7a32;
+}
+
+.not-found {
+  display: none;
+  padding: 16px 0;
+}
+
+.not-found.is-visible {
+  display: block;
+}
+
+.store-hidden {
+  display: none !important;
+}
+
+.card--primary.is-filtered-out {
+  display: none !important;
+}
+
+.overview__add-wish {
+  margin-top: 8px;
+}
+
+.badge--count[data-count="0"] {
+  display: none;
+}
